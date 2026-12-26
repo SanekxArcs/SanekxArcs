@@ -1,53 +1,84 @@
-# Oleksandr (SanekxArcs)
-
 <p align="center">
-  <img alt="Sanekx Arcs" src="https://shieldcn.dev/header/glow.svg?title=Sanekx+Arcs&subtitle=Frontend+Developer&size=wide&mode=dark&theme=emerald&font=geist-mono&logo=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fy87h9ezi%2Fproduction%2Ff29ad1160c12f7220d6a9cff77b07c6c21c70f1d.png&logoColor=ffffff&mode=dark" />
+  <a href="https://o-d.dev"><img src="./assets/hero.svg" width="100%" alt="Oleksandr Dzisiak. I build websites and web applications."></a>
 </p>
 
 <p align="center">
-  <a href="https://o-d.dev" target="_blank"><img alt="Portfolio" src="https://shieldcn.dev/badge/Portfolio-o--d.dev-10b981.svg?logo=vercel&logoColor=white&size=lg" /></a>
-  <a href="https://t.me/Sanekx_Arcs" target="_blank"><img alt="Telegram" src="https://shieldcn.dev/badge/Telegram-Sanekx__Arcs-26A5E4.svg?logo=telegram&logoColor=white&size=lg" /></a>
+  <a href="https://o-d.dev"><img alt="Portfolio: o-d.dev" src="https://shieldcn.dev/badge/Portfolio-o--d.dev-10b981.svg?size=lg&logo=ri:RiGlobalLine&logoColor=white"></a>
+  <a href="https://t.me/Sanekx_Arcs"><img alt="Telegram: Sanekx_Arcs" src="https://shieldcn.dev/badge/Telegram-Sanekx__Arcs-26A5E4.svg?size=lg&logo=telegram&logoColor=white"></a>
 </p>
 
-## 🛠️ Tech Stack
+Hi, I'm Oleksandr, a developer based in Poland. At work I help online shops add search and product recommendations. In my own time I build products from the first sketch to support, and most of them started as something I needed myself.
+
+| 2,300+ | 35+ | 500+ |
+|:---:|:---:|:---:|
+| players registered on [TunerFest](https://tunerfest.app) | online shops launched | installs of my [Windows mods](https://windhawk.net/mods/taskbar-mini-folders) |
+
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SanekxArcs/tunerfest-showcase"><img src="./assets/tunerfest.webp" alt="TunerFest"></a>
+      <br><b><a href="https://github.com/SanekxArcs/tunerfest-showcase">TunerFest</a></b> · <a href="https://tunerfest.app">live</a>
+      <br>Community platform for The Crew Motorfest. The case study covers the architecture and the decisions behind it.
+      <br><sub>Next.js · Sanity · OpenLayers · Stripe</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SanekxArcs/side-buddy-manager"><img src="./assets/side-buddy.webp" alt="Side Buddy Manager"></a>
+      <br><b><a href="https://github.com/SanekxArcs/side-buddy-manager">Side Buddy Manager</a></b>
+      <br>Chrome side panel that keeps tabs, projects and saved links in one tree. Works locally, no account.
+      <br><sub>React · TypeScript · WXT · 680+ unit tests</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/SanekxArcs/fix-errors-ai"><img src="./assets/fix-errors.webp" alt="Fix Errors AI"></a>
+      <br><b><a href="https://github.com/SanekxArcs/fix-errors-ai">Fix Errors AI</a></b>
+      <br>Fixes, rewrites and translates text right where you type, with your own Gemini key or a local model.
+      <br><sub>Chrome extension · WinUI 3 · Kotlin</sub>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/SanekxArcs/yousurf"><img src="./assets/yousurf.webp" alt="YouSurf"></a>
+      <br><b><a href="https://github.com/SanekxArcs/yousurf">YouSurf</a></b>
+      <br>Rhythm runner that builds its road live from the song you play on YouTube Music.
+      <br><sub>three.js · TypeScript · Chrome extension</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/SanekxArcs/math-master-for-kids"><img src="./assets/math-master.webp" alt="Math Master"></a>
+      <br><b><a href="https://github.com/SanekxArcs/math-master-for-kids">Math Master</a></b> · <a href="https://math-trening-7plus-years.vercel.app">live</a>
+      <br>Offline-first math practice for kids, with a dashboard that shows parents the weak spots.
+      <br><sub>React · Convex · PWA</sub>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/SanekxArcs/runefall"><img src="./assets/runefall.webp" alt="Runefall"></a>
+      <br><b><a href="https://github.com/SanekxArcs/runefall">Runefall</a></b> · <a href="https://runefall-two.vercel.app">play</a>
+      <br>Two-player 3D dice duel with real physics. Play on one screen, against a bot or peer to peer.
+      <br><sub>three.js · WebRTC · TypeScript</sub>
+    </td>
+  </tr>
+</table>
+
+## Open source
+
+Three mods and seven merged pull requests in [**ramensoftware/windhawk-mods**](https://github.com/ramensoftware/windhawk-mods/pulls?q=is%3Apr+author%3ASanekxArcs), the collection of Windows customizations:
+
+- [Taskbar Mini Folders](https://windhawk.net/mods/taskbar-mini-folders)
+- [Automatic Folder Icons](https://windhawk.net/mods/auto-folder-icons)
+- [Language Cursor](https://windhawk.net/mods/language-cursor)
+
+## Tools I reach for
+
+**Web:** React, Next.js, TypeScript, Tailwind CSS, three.js<br>
+**Data:** Sanity, Supabase, Convex<br>
+**Beyond the browser:** Chrome extensions, Electron, Kotlin, C++
 
 <p align="center">
-  <img alt="JavaScript" src="https://shieldcn.dev/badge/javascript-F7DF1E.svg?variant=branded&logo=javascript&logoColor=black&size=default" />
-  <img alt="TypeScript" src="https://shieldcn.dev/badge/typescript-007ACC.svg?variant=branded&logo=typescript&logoColor=white&size=default" />
-  <img alt="React" src="https://shieldcn.dev/badge/react-20232a.svg?variant=branded&logo=react&logoColor=61DAFB&size=default" />
-  <img alt="Next.js" src="https://shieldcn.dev/badge/next.js-000000.svg?variant=branded&logo=nextdotjs&logoColor=white&size=default" />
-  <img alt="Tailwind CSS" src="https://shieldcn.dev/badge/tailwindcss-38B2AC.svg?variant=branded&logo=tailwindcss&logoColor=white&size=default" />
-  <img alt="Shadcn/UI" src="https://shieldcn.dev/badge/shadcn%2Fui-000000.svg?variant=branded&logo=shadcnui&logoColor=white&size=default" />
-  <img alt="Redux" src="https://shieldcn.dev/badge/redux-593d88.svg?variant=branded&logo=redux&logoColor=white&size=default" />
-  <img alt="Vercel" src="https://shieldcn.dev/badge/vercel-000000.svg?variant=branded&logo=vercel&logoColor=white&size=default" />
-  <img alt="Docker" src="https://shieldcn.dev/badge/docker-2496ED.svg?variant=branded&logo=docker&logoColor=white&size=default" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/chart/github/commits/SanekxArcs.svg?theme=emerald&mode=dark&title=Lifetime+commits">
+    <img width="620" alt="Lifetime commits chart" src="https://shieldcn.dev/chart/github/commits/SanekxArcs.svg?theme=emerald&mode=light&title=Lifetime+commits">
+  </picture>
 </p>
 
-## 🏆 Achievements & Metrics
-
-- 🚩 **78+ repos:** some is OP. Pull Shark & YOLO badges.
-- 💬 *Ask me about:* code refactoring, UI best practices, database migrations.
-
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img alt="GitHub stats" src="https://shieldcn.dev/group/github/SanekxArcs/SanekxArcs/stars+github/SanekxArcs/SanekxArcs/forks+github/SanekxArcs/SanekxArcs/watchers+github/SanekxArcs/SanekxArcs/contributors+github/SanekxArcs/SanekxArcs/last-commit.svg?variant=secondary" />
-</p>
-
-<p align="center">
-  <img alt="Commit activity" src="https://shieldcn.dev/chart/github/commits/SanekxArcs.svg?theme=emerald&mode=dark&title=Lifetime+Commits" />
-</p>
-
-## 🙌 Let's Connect!
-
-**Open for collaborations & freelance projects**
-> "Code is like humor. When you have to explain it, it's bad." — Cory House
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SanekxArcs&label=Profile+Views&color=10b981&style=flat" alt="Profile Views"/>
-  <br>
-  <img src="https://www.codewars.com/users/SanekxArsc/badges/micro" alt="CodeWars Badge"/>
-</p>
+<p align="center"><b>Open for collaborations and freelance projects.</b> Write to me on <a href="https://t.me/Sanekx_Arcs">Telegram</a> or through <a href="https://o-d.dev">o-d.dev</a>.</p>
