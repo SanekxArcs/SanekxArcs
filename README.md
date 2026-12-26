@@ -64,17 +64,31 @@ Hi, I'm Oleksandr, a developer based in Poland. At work I help online shops add 
 
 ## Open source
 
-Three mods and seven merged pull requests in [**ramensoftware/windhawk-mods**](https://github.com/ramensoftware/windhawk-mods/pulls?q=is%3Apr+author%3ASanekxArcs), the collection of Windows customizations:
-
-- [Taskbar Mini Folders](https://windhawk.net/mods/taskbar-mini-folders)
-- [Automatic Folder Icons](https://windhawk.net/mods/auto-folder-icons)
-- [Language Cursor](https://windhawk.net/mods/language-cursor)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AprilNEA/OpenLogi/pull/2843"><img src="./assets/openlogi.webp" alt="Actions Ring editor for OpenLogi"></a>
+      <br><b><a href="https://github.com/AprilNEA/OpenLogi">OpenLogi</a></b> · Rust · open pull requests
+      <br>An open alternative to Logitech Options+. I use my version on my own MX Master 4.
+      <br><a href="https://github.com/AprilNEA/OpenLogi/pull/2843">Actions Ring editor</a>: many rings, folders, custom icons, typed text on Windows
+      <br><a href="https://github.com/AprilNEA/OpenLogi/pull/2832">Shortcut names and on-screen hints</a>: see what a button or gesture does
+      <br><sub>Not merged yet. The code is in <a href="https://github.com/SanekxArcs/OpenLogi/tree/feat/ring-folders-multi">my fork</a>.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ramensoftware/windhawk-mods/pulls?q=is%3Apr+author%3ASanekxArcs"><img src="./assets/windhawk.webp" alt="Three Windhawk mods for Windows"></a>
+      <br><b><a href="https://github.com/ramensoftware/windhawk-mods/pulls?q=is%3Apr+author%3ASanekxArcs">Windhawk mods</a></b> · C++ · 7 merged pull requests
+      <br><a href="https://windhawk.net/mods/taskbar-mini-folders">Taskbar Mini Folders</a>: groups of apps on the taskbar
+      <br><a href="https://windhawk.net/mods/auto-folder-icons">Automatic Folder Icons</a>: a project's own icon on its folder
+      <br><a href="https://windhawk.net/mods/language-cursor">Language Cursor</a>: the keyboard language by the pointer
+    </td>
+  </tr>
+</table>
 
 ## Tools I reach for
 
 **Web:** React, Next.js, TypeScript, Tailwind CSS, three.js<br>
 **Data:** Sanity, Supabase, Convex<br>
-**Beyond the browser:** Chrome extensions, Electron, Kotlin, C++
+**Beyond the browser:** Chrome extensions, Electron, Kotlin, Rust, C++
 
 <p align="center">
   <a href="https://github.com/SanekxArcs?tab=repositories"><img width="620" alt="Lifetime commits chart" src="https://shieldcn.dev/chart/github/commits/SanekxArcs.svg?theme=emerald&mode=dark&title=Lifetime+commits"></a>
