@@ -54,12 +54,13 @@ Hi, I'm Oleksandr, a developer based in Poland. At work I help online shops add 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/SanekxArcs/math-master-for-kids"><img src="./assets/kids-apps.webp" alt="Three learning apps for kids: reading, math and Polish"></a>
-      <br><b>Learning apps for kids</b>
+      <a href="https://github.com/SanekxArcs/math-master-for-kids"><img src="./assets/kids-apps.webp" alt="Three learning apps for kids and the parent panel of Kid Mode"></a>
+      <br><b>Learning apps and parental control</b>
       <br><a href="https://github.com/SanekxArcs/math-master-for-kids">Math Master</a>: math with combos and pets · <a href="https://math-trening-7plus-years.vercel.app">live</a>
       <br><a href="https://github.com/SanekxArcs/reading-trening-for-kids">Chytayko</a>: reading for understanding · <a href="https://reading-trening.vercel.app">live</a>
       <br><a href="https://github.com/SanekxArcs/polish-trening-for-kids">Słówko</a>: Polish spelling and grammar · <a href="https://polish-trening.vercel.app">live</a>
-      <br><sub>React · TypeScript · PWA</sub>
+      <br><b>Kid Mode</b>: Android launcher that locks the tablet to approved apps. Parents set limits, sleep hours and tasks from their phone, and learning earns play time. Private for now.
+      <br><sub>React · TypeScript · PWA · Kotlin</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/SanekxArcs/runefall"><img src="./assets/runefall.webp" alt="Runefall"></a>
