@@ -75,10 +75,10 @@ Three mods and seven merged pull requests in [**ramensoftware/windhawk-mods**](h
 **Beyond the browser:** Chrome extensions, Electron, Kotlin, C++
 
 <p align="center">
-  <picture>
+  <a href="https://github.com/SanekxArcs?tab=repositories"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/chart/github/commits/SanekxArcs.svg?theme=emerald&mode=dark&title=Lifetime+commits">
     <img width="620" alt="Lifetime commits chart" src="https://shieldcn.dev/chart/github/commits/SanekxArcs.svg?theme=emerald&mode=light&title=Lifetime+commits">
-  </picture>
+  </picture></a>
 </p>
 
 <p align="center"><b>Open for collaborations and freelance projects.</b> Write to me on <a href="https://t.me/Sanekx_Arcs">Telegram</a> or through <a href="https://o-d.dev">o-d.dev</a>.</p>
