@@ -17,11 +17,19 @@ Hi, I'm Oleksandr, a developer based in Poland. At work I help online shops add 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <a href="https://github.com/SanekxArcs/tunerfest-showcase"><img src="./assets/tunerfest.webp" alt="TunerFest"></a>
       <br><b><a href="https://github.com/SanekxArcs/tunerfest-showcase">TunerFest</a></b> · <a href="https://tunerfest.app">live</a>
       <br>Community platform for The Crew Motorfest. The case study covers the architecture and the decisions behind it.
       <br><sub>Next.js · Sanity · OpenLayers · Stripe</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://food-shop-demo.vercel.app/en"><img src="./assets/nori-house.webp" alt="Nori House, a food delivery shop"></a>
+      <br><b><a href="https://food-shop-demo.vercel.app/en">Nori House</a></b> · <a href="https://food-shop-demo.vercel.app/en">live demo</a>
+      <br>Online shop for a sushi and pizza kitchen: storefront, delivery zones, promotions and a back office, in three languages. Demo brand and data.
+      <br><sub>Next.js · Supabase · MapLibre · Tailwind CSS</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/SanekxArcs/fix-errors-ai"><img src="./assets/fix-errors.webp" alt="Fix Errors AI for browsers, Windows and Android"></a>
