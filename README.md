@@ -24,20 +24,20 @@ Hi, I'm Oleksandr, a developer based in Poland. At work I help online shops add 
       <br><sub>Next.js · Sanity · OpenLayers · Stripe</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/SanekxArcs/fix-errors-ai"><img src="./assets/fix-errors.webp" alt="Fix Errors AI for browsers, Windows and Android"></a>
+      <br><b><a href="https://github.com/SanekxArcs/fix-errors-ai">Fix Errors AI</a></b>
+      <br>The tool I use every day. Fixes, rewrites and translates text in place, with your own Gemini key or a local model.
+      <br><sub>Browser extension · Windows app (WinUI 3) · Android app (Kotlin)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/SanekxArcs/side-buddy-manager"><img src="./assets/side-buddy.webp" alt="Side Buddy Manager"></a>
       <br><b><a href="https://github.com/SanekxArcs/side-buddy-manager">Side Buddy Manager</a></b>
       <br>Chrome side panel that keeps tabs, projects and saved links in one tree. Works locally, no account.
       <br><sub>React · TypeScript · WXT · 680+ unit tests</sub>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/SanekxArcs/fix-errors-ai"><img src="./assets/fix-errors.webp" alt="Fix Errors AI"></a>
-      <br><b><a href="https://github.com/SanekxArcs/fix-errors-ai">Fix Errors AI</a></b>
-      <br>Fixes, rewrites and translates text right where you type, with your own Gemini key or a local model.
-      <br><sub>Chrome extension · WinUI 3 · Kotlin</sub>
-    </td>
-    <td valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/SanekxArcs/yousurf"><img src="./assets/yousurf.webp" alt="YouSurf"></a>
       <br><b><a href="https://github.com/SanekxArcs/yousurf">YouSurf</a></b>
       <br>Rhythm runner that builds its road live from the song you play on YouTube Music.
@@ -45,13 +45,15 @@ Hi, I'm Oleksandr, a developer based in Poland. At work I help online shops add 
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <a href="https://github.com/SanekxArcs/math-master-for-kids"><img src="./assets/math-master.webp" alt="Math Master"></a>
-      <br><b><a href="https://github.com/SanekxArcs/math-master-for-kids">Math Master</a></b> · <a href="https://math-trening-7plus-years.vercel.app">live</a>
-      <br>Offline-first math practice for kids, with a dashboard that shows parents the weak spots.
-      <br><sub>React · Convex · PWA</sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SanekxArcs/math-master-for-kids"><img src="./assets/kids-apps.webp" alt="Three learning apps for kids: reading, math and Polish"></a>
+      <br><b>Learning apps for kids</b>
+      <br><a href="https://github.com/SanekxArcs/math-master-for-kids">Math Master</a>: math with combos and pets · <a href="https://math-trening-7plus-years.vercel.app">live</a>
+      <br><a href="https://github.com/SanekxArcs/reading-trening-for-kids">Chytayko</a>: reading for understanding · <a href="https://reading-trening.vercel.app">live</a>
+      <br><a href="https://github.com/SanekxArcs/polish-trening-for-kids">Słówko</a>: Polish spelling and grammar · <a href="https://polish-trening.vercel.app">live</a>
+      <br><sub>React · TypeScript · PWA</sub>
     </td>
-    <td valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/SanekxArcs/runefall"><img src="./assets/runefall.webp" alt="Runefall"></a>
       <br><b><a href="https://github.com/SanekxArcs/runefall">Runefall</a></b> · <a href="https://runefall-two.vercel.app">play</a>
       <br>Two-player 3D dice duel with real physics. Play on one screen, against a bot or peer to peer.
