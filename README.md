@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://o-d.dev"><img src="./assets/hero.svg" width="100%" alt="Oleksandr Dzisiak. I build websites and web applications."></a>
+  <a href="https://o-d.dev"><img src="./assets/hero.svg" width="100%" alt="Sanekx Arcs. I build websites and web applications."></a>
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
   <a href="https://t.me/Sanekx_Arcs"><img alt="Telegram: Sanekx_Arcs" src="https://shieldcn.dev/badge/Telegram-Sanekx__Arcs-26A5E4.svg?size=lg&logo=telegram&logoColor=white"></a>
 </p>
 
-Hi, I'm Oleksandr, a developer based in Poland. At work I help online shops add search and product recommendations. In my own time I build products from the first sketch to support, and most of them started as something I needed myself.
+Hi, I'm Sanekx, a developer based in Poland. At work I help online shops add search and product recommendations. In my own time I build products from the first sketch to support, and most of them started as something I needed myself.
 
 | 2,300+ | 35+ | 500+ |
 |:---:|:---:|:---:|
