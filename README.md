@@ -85,7 +85,7 @@ Hi, I'm Sanekx, a developer based in Poland. At work I help online shops add sea
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ramensoftware/windhawk-mods/pulls?q=is%3Apr+author%3ASanekxArcs"><img src="./assets/windhawk.webp" alt="Three Windhawk mods for Windows"></a>
-      <br><b><a href="https://github.com/ramensoftware/windhawk-mods/pulls?q=is%3Apr+author%3ASanekxArcs">Windhawk mods</a></b> · C++ · 7 merged pull requests
+      <br><b><a href="https://github.com/ramensoftware/windhawk-mods/pulls?q=is%3Apr+author%3ASanekxArcs">Windhawk mods</a></b> · C++ · 10 merged pull requests
       <br><a href="https://windhawk.net/mods/taskbar-mini-folders">Taskbar Mini Folders</a>: groups of apps on the taskbar
       <br><a href="https://windhawk.net/mods/auto-folder-icons">Automatic Folder Icons</a>: a project's own icon on its folder
       <br><a href="https://windhawk.net/mods/language-cursor">Language Cursor</a>: the keyboard language by the pointer
